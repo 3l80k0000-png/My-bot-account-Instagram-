@@ -1,0 +1,7 @@
+python-telegram-bot[job-queue]>=21,<23
+fastapi
+uvicorn
+sqlalchemy>=2
+psycopg[binary]
+httpx
+python-multipart
